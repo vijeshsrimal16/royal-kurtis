@@ -1,7 +1,26 @@
+import Navbar from "../components/layout/navbar/Navbar";
+
+import Box from "@mui/material/Box";
+import Typography from "@mui/material/Typography";
+
 export default function HomePage() {
   return (
-    <main>
-      <h1>Royal Kurtis</h1>
-    </main>
+    <>
+      <Navbar />
+
+      <Box
+        sx={{
+          minHeight: "100vh",
+          bgcolor: "background.default",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+        }}
+      >
+        <Typography variant="h2">
+          Hero Section Coming Next 🚀
+        </Typography>
+      </Box>
+    </>
   );
 }
